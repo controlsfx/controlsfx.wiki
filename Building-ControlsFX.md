@@ -7,7 +7,6 @@ ControlsFX library consists of several projects, which can all be built at once 
 - Building  `controlsfx-samples` requires cached dependency to `controlsfx` artifact. In order to see your changes in `controlsfx` show up in `controlsfx-samples`, run ***gradle clean install*** on `controlsfx`
 - To execute `controlsfx-samples` from command line use ***gradle run***  inside `controlsfx-samples` subproject
 
----
 ## Importing into IDE ##
 
 ### Eclipse ###
