@@ -5,12 +5,10 @@ Please take a moment to review this document in order to make the contribution p
 Do you have a new cool feature that you'd like to contribute? Or a fix for a bug? 
 Great! The ControlsFX project loves code contributions, improvements, and bug fixes, but we require that they follow a set of guidelines and that they are contributed in a specific way.
 
----
 ## ControlsFX CLA ##
 
 Before accepting your pull requests, we ask that you please read and sign [our CLA](http://cla.controlsfx.org).
 
----
 ## Code Rules ##
 
 ### Code Style ###
@@ -21,7 +19,6 @@ ControlsFX is released under the 3-clause BSD license. It is required that all s
 
 * If the source file is new, the date should just be the current year.
 * If you are editing an existing source file, the format should be <created year>, <current year>. For example, if the file was created in 2012, and it is currently 2014, it should say '2012, 2014'.
----
 
 ## Advice for Contributors ##
 
