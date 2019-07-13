@@ -4,9 +4,7 @@ ControlsFX is very fortunate to have a team of people who support it by translat
 
 ## Getting Started
 
-Contributors wishing to help translate ControlsFX can find the translation project on [[http://i18n.controlsfx.org]].
-
-The amount of work to translate ControlsFX is minimal. You can gauge this for yourself by having a look at the [existing translation files in our repository](https://bitbucket.org/controlsfx/controlsfx/src/default/controlsfx/src/main/resources/controlsfx.properties).
+The amount of work to translate ControlsFX is minimal. You can gauge this for yourself by having a look at the [existing translation files in our repository](https://github.com/controlsfx/controlsfx/blob/master/controlsfx/src/main/resources/controlsfx.properties).
 
 ## Transifex
 
@@ -14,14 +12,14 @@ Go to https://www.transifex.com/signup/contributor/ and fill out the form to cre
 
 ### Join a Translation Team
 
-1. Once you’ve set up your account, visit [[http://i18n.controlsfx.org]] to become a translator for your language.
+1. Once you’ve set up your account, visit [[https://www.transifex.com/controlsfx/controlsfx/]] to become a translator for your language.
 2. When you visit the project page, it looks like this. If your language is listed, click on the name of the language to go to the language’s page. Here is an example of choosing the Lithuanian translation project:
 
-![Transifex 1.png](https://bitbucket.org/repo/r8xAgM/images/1360602022-Transifex%201.png)
+![Transifex 1.png](images/i18n/transifex-1.png)
 
 3. Once you’re on the language’s page, click “Join team” to become part of the translation team for that language:
 
-![Transifex 4.png](https://bitbucket.org/repo/r8xAgM/images/4097200370-Transifex%204.png)
+![Transifex 2.png](images/i18n/transifex-2.png)
 
 Once you’ve joined a translation team, you can begin translating strings immediately! 
 
@@ -29,11 +27,11 @@ Once you’ve joined a translation team, you can begin translating strings immed
 
 When you are on a language page you will see the available resource to translate.
 
-![Transifex 2.png](https://bitbucket.org/repo/r8xAgM/images/1176433829-Transifex%202.png)
+![Transifex 3.png](images/i18n/transifex-3.png)
 
 Click on it and select "Translate now". 
 
-![Transifex 3.png](https://bitbucket.org/repo/r8xAgM/images/4281439147-Transifex%203.png)
+![Transifex 4.png](images/i18n/transifex-4.png)
 
 This will open the Transifex web editor in which you can edit the translations. For more help regarding the web editor visit [Introduction to the Web Editor](http://support.transifex.com/customer/portal/articles/972120-introduction-to-the-web-editor).
 
