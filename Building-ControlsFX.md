@@ -1,5 +1,3 @@
-## Building ControlsFX ##
-
 ControlsFX library consists of several projects, which can all be built at once or separately.
 
 - Building the whole project: execute ***gradle clean build*** in the root of the project
