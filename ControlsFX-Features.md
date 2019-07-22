@@ -8,7 +8,7 @@ Please click on the feature for more details and a link to the relevant javadoc 
 * [ButtonBar](#buttonbar)
 * [CheckComboBox / CheckListView / CheckTreeView](#checked)
 * [Decoration / Validation](#decorationvalidation)
-* [Dialogs](http://fxexperience.com/controlsfx/features/dialogs/)
+* [Dialogs](#dialogs)
 * [FXSampler](#fxsampler)
 * [Glyph font pack support](#glyph)
 * [GridView](#gridview)
@@ -88,7 +88,7 @@ ControlsFX 8.0.6 introduced a brand new decoration framework to allow developers
 <p align="center">CSS decorations showing how validation failed</p>
 
 
-## Dialogs
+## <a id="dialogs"></a>Dialogs
 
 The ControlsFX Dialogs class contains a collection of pre-built, modal dialogs providing a really simple yet powerful API. Supports all manner of pre-built dialogs, and even allows for custom dialogs to be easily created. Starting with ControlsFX 8.0.2, we also included support for [native dialog titlebars](http://fxexperience.com/2013/10/announcing-controlsfx-8-0-2/).
 
