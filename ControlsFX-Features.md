@@ -29,6 +29,7 @@ Please click on the feature for more details and a link to the relevant javadoc 
 * [SpreadsheetView](#spreadsheetview)
 * [TaskProgressView](#taskprogressview)
 * [TextFields](#textfields)
+* [ToggleSwitch](#toggleswitch)
 * [Top Quality JavaDocs!](#javadocs)
 * [Translations](#translations)
 * [WorldMapView](#worldmapview)
@@ -240,6 +241,12 @@ In addition, there is API to make it really easy for you to customise a TextFiel
 
 <p align="center"><img alt="TextFieldsExample" src="images/features/TextFieldsExample.png"/></p>
 <p align="center">TextField with nodes</p>
+
+## <a id="toggleswitch"></a>ToggleSwitch  
+Much like a Toggle Button this control allows the user to toggle between one of two states. It has been popularized in touch based devices where its usage is particularly useful because unlike a checkbox the finger touch of a user doesn't obscure the control.
+
+<p align="center"><img alt="ToggleSwitch" src="images/features/ToggleSwitch.png"/></p>
+<p align="center">Toggle Switch</p>
 
 ## <a id="javadocs"></a>Top Quality JavaDocs!
 One of the goals of ControlsFX is to have high quality JavaDocs, so one of the main drivers for every release is to improve those further. As always, [the JavaDocs can be read online](https://controlsfx.bitbucket.io/index.html?/), but they are also available as part of the download. The intention is that the JavaDocs should be the primary way of people learning how to use the ControlsFX API, so there are good code samples and screenshots of the controls in action. Hopefully this will help to get people started quickly.
