@@ -254,3 +254,4 @@ A simple map view showing either the entire world or a list of countries. The vi
 <p align="center">World Map View</p>
 
 If you like what you see in the list above, be sure to go to the [ControlsFX](https://github.com/controlsfx/controlsfx) main page and star the repository! 🙂
+ 
