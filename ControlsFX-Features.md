@@ -23,6 +23,7 @@ Please click on the feature for more details and a link to the relevant javadoc 
 * [PropertySheet](#propertysheet)
 * [RangeSlider](#rangeslider)
 * [Rating](#rating)
+* [SegmentedBar](#segmentedbar)
 * [SegmentedButton](#segmentedbutton)
 * [SnapshotView](#snapshotview)
 * [SpreadsheetView](#spreadsheetview)
@@ -30,6 +31,7 @@ Please click on the feature for more details and a link to the relevant javadoc 
 * [TextFields](#textfields)
 * [Top Quality JavaDocs!](#javadocs)
 * [Translations](#translations)
+* [WorldMapView](#worldmapview)
 
 ## <a id="actions"></a>Actions API
 The [Actions](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/action/Action.html) API is used by both the dialogs API and the ButtonBar API. It essentially abstracts away the notion of how a control is represented, instead focusing on the properties of the control (e.g. text, graphic, etc). This makes it really easy to reuse the same Action in multiple places in your UI. We’ve also developed convenience API to convert Actions into the common UI controls (see the ActionUtils class for these methods). In recent releases, we’ve built on to the Actions API to include functionality such as:
@@ -202,6 +204,12 @@ When you have a ToggleGroup with buttons in it, it looks nicer when the buttons 
 <p align="center"><img alt="SegmentedButton" src="images/features/segmentedButton.png"/></p>
 <p align="center">A SegmentedButton Control</p>
 
+## <a id="segmentedbar"></a>SegmentedBar  
+A control that makes it easy to create a horizontal or vertical bar that visualizes the segmentation of a total value. It consists of several segments, each segment representing a value. The sum of all values is the total value of the bar.
+ 
+<p align="center"><img alt="SegmentedBar" src="images/features/segmentedbar.png"/></p>
+<p align="center">Segmented Bar Variations</p>
+
 ## <a id="snapshotview"></a>SnapshotView  
 The SnapshotView is a control that allows for users to draw a bounding box inside a scenegraph (or typically in an ImageView). This bounding box represents the dimensions of their selection, and from which an image can be created of the selected area. This is another of those controls that is easier to describe with an image, so, see below! 🙂
 
@@ -238,5 +246,11 @@ One of the goals of ControlsFX is to have high quality JavaDocs, so one of the m
 
 ## <a id="translations"></a>Translations
 We did a big push in ControlsFX 8.0.6 to externalise all translatable strings, and to get the community to help translate these strings into their local languages. As of ControlsFX 8.0.6, we are now [translated into 17 languages](https://github.com/controlsfx/controlsfx/wiki/ControlsFX-i18n)! Hopefully in future versions we can take that number even higher, but for now we really do have an excellent amount of language coverage.
+
+## <a id="worldmapview"></a>World Map View
+A simple map view showing either the entire world or a list of countries. The view is not capable of displaying detailed map information. The view is based on simple SVG data found in a properties file of the ControlsFX distribution. A big advantage of this approach is the fact that the view can be run without a network connection. In addition to showing countries or the world the view can also show locations. The map can be customized by specifying custom factories for the country and location views.
+
+<p align="center"><img alt="world-map-view" src="images/features/world-map.png"/></p>
+<p align="center">World Map View</p>
 
 If you like what you see in the list above, be sure to go to the [ControlsFX](https://github.com/controlsfx/controlsfx) main page and star the repository! 🙂
