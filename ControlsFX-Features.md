@@ -23,6 +23,7 @@ Please click on the feature for more details and a link to the relevant javadoc 
 * [PropertySheet](#propertysheet)
 * [RangeSlider](#rangeslider)
 * [Rating](#rating)
+* [SearchableComboBox](#searchablecombobox)
 * [SegmentedBar](#segmentedbar)
 * [SegmentedButton](#segmentedbutton)
 * [SnapshotView](#snapshotview)
@@ -38,7 +39,6 @@ Please click on the feature for more details and a link to the relevant javadoc 
 The [Actions](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/action/Action.html) API is used by both the dialogs API and the ButtonBar API. It essentially abstracts away the notion of how a control is represented, instead focusing on the properties of the control (e.g. text, graphic, etc). This makes it really easy to reuse the same Action in multiple places in your UI. We’ve also developed convenience API to convert Actions into the common UI controls (see the ActionUtils class for these methods). In recent releases, we’ve built on to the Actions API to include functionality such as:
 
 *   An [ActionProxy annotation](https://controlsfx.bitbucket.io/index.html?org/controlsfx/control/action/ActionProxy.html) (to create actions directly by annotating methods) which can be discovered at runtime using the [ActionMap](https://controlsfx.bitbucket.io/index.html?org/controlsfx/control/action/ActionMap.html) class.
-*   Support for [ActionTraits](https://controlsfx.bitbucket.io/index.html?org/controlsfx/dialog/Dialog.ActionTrait.html) to more cleanly specify the functionality of actions when used in dialogs.
 *   [ActionTextBehavior](https://controlsfx.bitbucket.io/index.html?org/controlsfx/control/action/ActionUtils.ActionTextBehavior.html) to more easily specify what text is shown in UI controls when built from an action.
 
 ## <a id="border"></a>Borders
@@ -89,14 +89,6 @@ ControlsFX 8.0.6 introduced a brand new decoration framework to allow developers
 
 <p align="center"><img alt="CSS decorations showing how validation failed" src="images/features/StyleClassValidationDecoration.png"/></p>
 <p align="center">CSS decorations showing how validation failed</p>
-
-
-## <a id="dialogs"></a>Dialogs
-
-The ControlsFX Dialogs class contains a collection of pre-built, modal dialogs providing a really simple yet powerful API. Supports all manner of pre-built dialogs, and even allows for custom dialogs to be easily created. Starting with ControlsFX 8.0.2, we also included support for [native dialog titlebars](http://fxexperience.com/2013/10/announcing-controlsfx-8-0-2/).
-
-<p align="center"><img alt="Dialogs" src="images/features/dialogs.png"/></p>
-<p align="center">Dialogs</p>
 
 ### Dialog ‘Command Links’ support
 
@@ -198,6 +190,12 @@ When you want a user to specify a range, right now you need to give them two tex
 
 <p align="center"><img alt="Rating" src="images/features/rating.png"/></p>
 <p align="center">A Rating Control</p>
+
+## <a id="searchablecombobox"></a>SearchableComboBox
+[SearchableComboBox](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/SearchableComboBox.html) is a simple extension of a ComboBox which shows a search field while the popup is showing. The user can type any text into this search field to filter the popup list.
+
+<p align="center"><img alt="SearchableComboBox" src="images/features/searchable-combo-box.png"/></p>
+<p align="center">A SearchableComboBox Control</p>
 
 ## <a id="segmentedbutton"></a>SegmentedButton  
 When you have a ToggleGroup with buttons in it, it looks nicer when the buttons are grouped together (rather than individual buttons). This is exactly what the [SegmentedButton](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/SegmentedButton.html) control does – it ‘merges’ together all of your buttons in a ToggleGroup so that it is clear to users that the buttons are related.
