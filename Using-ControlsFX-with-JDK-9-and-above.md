@@ -28,6 +28,18 @@ Adding the following as a JVM flag to the project should fix the exception:
 --add-opens=javafx.controls/javafx.scene.control.skin=org.controlsfx.controls
 ```
 
+Similarly, if you are using ControlsFX in a non-modular project, then the exception would be something similar to:
+
+```
+Caused by: java.lang.reflect.InaccessibleObjectException: Unable to make field private final javafx.scene.control.skin.VirtualFlow javafx.scene.control.skin.VirtualContainerBase.flow accessible: module javafx.controls does not "opens javafx.scene.control.skin" to unnamed module @0x6ea6fae3
+```
+
+In the exception, module "org.controlsfx.controls" is replaced with "unnamed module @0x6ea6fae3". JDK refers everything on classpath to **ALL-UNNAMED** module. Therefore, to fix the exception we need to open the package to module "ALL-UNNAMED".
+
+```
+--add-opens=javafx.controls/javafx.scene.control.skin=ALL-UNNAMED
+```
+
 ## Controls or API
 
 ### AutoCompletionBinding
