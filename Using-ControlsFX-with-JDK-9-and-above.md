@@ -80,12 +80,6 @@ In the exception, module "org.controlsfx.controls" is replaced with "unnamed mod
 --add-exports=javafx.graphics/com.sun.javafx.scene.traversal=org.controlsfx.controls
 ```
 
-### SVGLoader
-
-```
---add-exports=javafx.web/com.sun.webkit=org.controlsfx.controls
-```
-
 ### TableRowExpanderColumn
 
 ```
