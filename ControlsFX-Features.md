@@ -5,7 +5,6 @@ Please click on the feature for more details and a link to the relevant javadoc 
 * [Actions](#actions)
 * [Borders](#borders)
 * [BreadcrumbBar](#breadcrumbbar)
-* [ButtonBar](#buttonbar)
 * [CheckComboBox / CheckListView / CheckTreeView](#checked)
 * [Decoration / Validation](#decorationvalidation)
 * [Dialogs](#dialogs)
@@ -36,10 +35,10 @@ Please click on the feature for more details and a link to the relevant javadoc 
 * [WorldMapView](#worldmapview)
 
 ## <a id="actions"></a>Actions API
-The [Actions](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/action/Action.html) API is used by both the dialogs API and the ButtonBar API. It essentially abstracts away the notion of how a control is represented, instead focusing on the properties of the control (e.g. text, graphic, etc). This makes it really easy to reuse the same Action in multiple places in your UI. We’ve also developed convenience API to convert Actions into the common UI controls (see the ActionUtils class for these methods). In recent releases, we’ve built on to the Actions API to include functionality such as:
+The [Actions](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/action/Action.html) API is used by both the dialogs API and the ButtonBar API. It essentially abstracts away the notion of how a control is represented, instead focusing on the properties of the control (e.g. text, graphic, etc). This makes it really easy to reuse the same Action in multiple places in your UI. We’ve also developed convenience API to convert Actions into the common UI controls (see the ActionUtils class for these methods). In recent releases, we’ve built on to the Actions API to include functionality such as:
 
-*   An [ActionProxy annotation](https://controlsfx.bitbucket.io/index.html?org/controlsfx/control/action/ActionProxy.html) (to create actions directly by annotating methods) which can be discovered at runtime using the [ActionMap](https://controlsfx.bitbucket.io/index.html?org/controlsfx/control/action/ActionMap.html) class.
-*   [ActionTextBehavior](https://controlsfx.bitbucket.io/index.html?org/controlsfx/control/action/ActionUtils.ActionTextBehavior.html) to more easily specify what text is shown in UI controls when built from an action.
+*   An [ActionProxy annotation](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/action/ActionProxy.html) (to create actions directly by annotating methods) which can be discovered at runtime using the [ActionMap](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/action/ActionMap.html) class.
+*   [ActionTextBehavior](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/action/ActionUtils.ActionTextBehavior.html) to more easily specify what text is shown in UI controls when built from an action.
 
 ## <a id="border"></a>Borders
 The Borders API is a simple (and still relatively exploratory) API that allows you to easily wrap panes or nodes with a border, in a similar fashion to the Swing BorderFactory API. Here’s a some code, and then a screenshot of what that code results in:
@@ -61,11 +60,6 @@ The BreadCrumbBar control is designed to allow people to easily navigate back up
 <p align="center"><img alt="The BreadCrumbBar UI control" src="images/features/breadCrumbBar.png"/></p>
 <p align="center">The BreadCrumbBar UI control</p>
 
-## <a id="buttonbar"></a>ButtonBar  
-[ButtonBar](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/ButtonBar.html) is a horizontal container for buttons, which automatically places the buttons in the correct position for the underlying operating system. Just annotate the buttons with their type and it’ll handle the rest!
-
-<p align="center"><img alt="The ButtonBar control" src="images/features/breadCrumbBar.png"/></p>
-<p align="center">The ButtonBar control</p>
 
 ## <a id="checked"></a>CheckComboBox / CheckListView / CheckTreeView
 All three controls offer the same functionality – support for checking zero or more items in a ComboBox, ListView, or a TreeView, and being able to easily retrieve the checked items from an underlying ‘check model’. These were already easily doable using standard JavaFX APIs, but this takes it a step further by automatically tracking the checkbox selections for you. Here’s a screenshot of each of the new controls:
@@ -104,7 +98,7 @@ We now support font packs (such as the excellent [Font Awesome](http://fontaweso
 <p align="center">GlyphFont</p>
 
 ## <a id="gridview"></a>GridView  
-[GridView](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/GridView.html) is a fast, virtualised grid container similar to ListView, except that there can be multiple cells on each row. Great for showing images!
+[GridView](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/GridView.html) is a fast, virtualised grid container similar to ListView, except that there can be multiple cells on each row. Great for showing images!
 
 <p align="center"><img alt="GridView" src="images/features/gridView.png"/></p>
 <p align="center">GridView</p>
@@ -116,7 +110,7 @@ A pane used to display a full-size content node and four initially hidden nodes 
 <p align="center">The HiddenSidesPane, with a node at the bottom that has animated into view</p>
 
 ## <a id="hyperlinklabel"></a>HyperlinkLabel  
-This is a control that I’ve always wanted but it has never seemed to have existed, so in a fit of frustration I quickly threw it together myself. Essentially, the use case is when you have a [block of text](http://www.github.com/controlsfx/controlsfx) in [which you](http://www.github.com/controlsfx/controlsfx/wiki) want to [embed hyperlinks](https://controlsfx.bitbucket.io/index.html?/) (kind of like what I just craftily did right there). In this situation you are left to painfully merge together Label and Hyperlink nodes, and hope everything works out. To save you this hassle, take HyperlinkLabel for a spin! This control takes a text string (like a Label), but you can annotate that string with text in [square braces]. By doing this, the text in square braces is automatically rendered as a hyperlink. You can then register a callback to be notified when a user clicks on the hyperlinks in the text (and then do the correct thing, based on the selected hyperlink). Here’s a thrilling screenshot of the control in action:
+This is a control that I’ve always wanted but it has never seemed to have existed, so in a fit of frustration I quickly threw it together myself. Essentially, the use case is when you have a [block of text](http://www.github.com/controlsfx/controlsfx) in [which you](http://www.github.com/controlsfx/controlsfx/wiki) want to [embed hyperlinks](https://github.com/controlsfx/controlsfx) (kind of like what I just craftily did right there). In this situation you are left to painfully merge together Label and Hyperlink nodes, and hope everything works out. To save you this hassle, take HyperlinkLabel for a spin! This control takes a text string (like a Label), but you can annotate that string with text in [square braces]. By doing this, the text in square braces is automatically rendered as a hyperlink. You can then register a callback to be notified when a user clicks on the hyperlinks in the text (and then do the correct thing, based on the selected hyperlink). Here’s a thrilling screenshot of the control in action:
 
 <p align="center"><img alt="HyperlinkLabel" src="images/features/hyperlinkLabel.png"/></p>
 <p align="center">HyperlinkLabel</p>
@@ -145,7 +139,7 @@ Here’s another screenshot, showing the master section above the detail section
 <p align="center">MasterDetailPane with DetailSide set to BOTTOM</p>
 
 ## <a id="notifications"></a>NotificationPane  
-The [NotificationPane](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/NotificationPane.html) control allows you to notify your users of something without requiring their immediate input (which you can do with the ControlsFX dialogs API). The NotificationPane will animate in and out of view, and provides support for an arbitrarily complex ‘graphic’ property (put any Node in there), as well as text and an area to place control buttons. It also supports two visual styles, continuing in our theme of providing light and dark styles.
+The [NotificationPane](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/NotificationPane.html) control allows you to notify your users of something without requiring their immediate input (which you can do with the ControlsFX dialogs API). The NotificationPane will animate in and out of view, and provides support for an arbitrarily complex ‘graphic’ property (put any Node in there), as well as text and an area to place control buttons. It also supports two visual styles, continuing in our theme of providing light and dark styles.
 
 <p align="center"><img alt="notication-pane-light-top" src="images/features/notication-pane-light-top.png"/></p>
 <p align="center">NotificationPane</p>
@@ -174,31 +168,31 @@ Of course, a PopOver with no content is a little sad, so here’s a screenshot o
 <p align="center">A PopOver with content</p>
 
 ## <a id="propertysheet"></a>PropertySheet  
-[PropertySheet](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/PropertySheet.html) is a vertical list of properties that can be edited with a number of pre-build editors (in the 8.0.1 release we support string, number, boolean, enumeration, color, and font editors). As well as supporting the built-in editors, you can provide custom editors for your specific use cases.
+[PropertySheet](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/PropertySheet.html) is a vertical list of properties that can be edited with a number of pre-build editors (in the 8.0.1 release we support string, number, boolean, enumeration, color, and font editors). As well as supporting the built-in editors, you can provide custom editors for your specific use cases.
 
 <p align="center"><img alt="propertySheet" src="images/features/propertySheet.png"/></p>
 <p align="center">A PropertySheet Control</p>
 
 ## <a id="rangeslider"></a>RangeSlider  
-When you want a user to specify a range, right now you need to give them two text fields to type into (or two sliders). Yuck! The [RangeSlider](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/RangeSlider.html) control is essentially the standard JavaFX slider but with two draggable thumbs on it – one representing the low value and the other the high value. Much better!
+When you want a user to specify a range, right now you need to give them two text fields to type into (or two sliders). Yuck! The [RangeSlider](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/RangeSlider.html) control is essentially the standard JavaFX slider but with two draggable thumbs on it – one representing the low value and the other the high value. Much better!
 
 <p align="center"><img alt="RangeSlider" src="images/features/rangeSlider.png"/></p>
 <p align="center">A RangeSlider Control</p>
 
 ## <a id="rating"></a>Rating  
-[Rating](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/Rating.html) is a simple control that allows users to specify a rating between zero and a maximum value. This control supports partial ratings and updating on hover or on click.
+[Rating](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/Rating.html) is a simple control that allows users to specify a rating between zero and a maximum value. This control supports partial ratings and updating on hover or on click.
 
 <p align="center"><img alt="Rating" src="images/features/rating.png"/></p>
 <p align="center">A Rating Control</p>
 
 ## <a id="searchablecombobox"></a>SearchableComboBox
-[SearchableComboBox](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/SearchableComboBox.html) is a simple extension of a ComboBox which shows a search field while the popup is showing. The user can type any text into this search field to filter the popup list.
+[SearchableComboBox](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/SearchableComboBox.html) is a simple extension of a ComboBox which shows a search field while the popup is showing. The user can type any text into this search field to filter the popup list.
 
 <p align="center"><img alt="SearchableComboBox" src="images/features/searchable-combo-box.png"/></p>
 <p align="center">A SearchableComboBox Control</p>
 
 ## <a id="segmentedbutton"></a>SegmentedButton  
-When you have a ToggleGroup with buttons in it, it looks nicer when the buttons are grouped together (rather than individual buttons). This is exactly what the [SegmentedButton](https://controlsfx.bitbucket.io/index.html?/org/controlsfx/control/SegmentedButton.html) control does – it ‘merges’ together all of your buttons in a ToggleGroup so that it is clear to users that the buttons are related.
+When you have a ToggleGroup with buttons in it, it looks nicer when the buttons are grouped together (rather than individual buttons). This is exactly what the [SegmentedButton](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/org/controlsfx/control/SegmentedButton.html) control does – it ‘merges’ together all of your buttons in a ToggleGroup so that it is clear to users that the buttons are related.
 
 <p align="center"><img alt="SegmentedButton" src="images/features/segmentedButton.png"/></p>
 <p align="center">A SegmentedButton Control</p>
@@ -247,7 +241,7 @@ Much like a Toggle Button this control allows the user to toggle between one of 
 <p align="center">Toggle Switch</p>
 
 ## <a id="javadocs"></a>Top Quality JavaDocs!
-One of the goals of ControlsFX is to have high quality JavaDocs, so one of the main drivers for every release is to improve those further. As always, [the JavaDocs can be read online](https://controlsfx.bitbucket.io/index.html?/), but they are also available as part of the download. The intention is that the JavaDocs should be the primary way of people learning how to use the ControlsFX API, so there are good code samples and screenshots of the controls in action. Hopefully this will help to get people started quickly.
+One of the goals of ControlsFX is to have high quality JavaDocs, so one of the main drivers for every release is to improve those further. As always, [the JavaDocs can be read online](https://controlsfx.github.io/javadoc/11.1.2/org.controlsfx.controls/module-summary.html), but they are also available as part of the download. The intention is that the JavaDocs should be the primary way of people learning how to use the ControlsFX API, so there are good code samples and screenshots of the controls in action. Hopefully this will help to get people started quickly.
 
 ## <a id="translations"></a>Translations
 We did a big push in ControlsFX 8.0.6 to externalise all translatable strings, and to get the community to help translate these strings into their local languages. As of ControlsFX 8.0.6, we are now [translated into 17 languages](https://github.com/controlsfx/controlsfx/wiki/ControlsFX-i18n)! Hopefully in future versions we can take that number even higher, but for now we really do have an excellent amount of language coverage.
