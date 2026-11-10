@@ -7,7 +7,7 @@ Great! The ControlsFX project loves code contributions, improvements, and bug fi
 
 ## ControlsFX CLA ##
 
-Before accepting your pull requests, we ask that you please read and sign [our CLA](http://cla.controlsfx.org).
+Before accepting your pull requests, we ask that you please read and sign [our CLA](https://docs.google.com/forms/d/e/1FAIpQLSfGmJDMdl9mPBiZLwhUXPNRKcSSJDawBHe_ED2ReSJGUt-puQ/viewform).
 
 ## Code Rules ##
 
